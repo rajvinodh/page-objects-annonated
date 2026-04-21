@@ -1,0 +1,97 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Page Object Demo Tests" verbose="1">
+
+    <test name="Flow 1 — Elements and Stale Invalidation">
+        <classes>
+            <class name="valid_non_scroll.level_0.ElementsTest"/>
+        </classes>
+    </test>
+
+    <test name="Flow 2 — Container Components">
+        <classes>
+            <class name="valid_non_scroll.level_0.ContainerTest"/>
+        </classes>
+    </test>
+
+    <test name="Flow 3 — Product List (LazyProxy)">
+        <classes>
+            <class name="valid_non_scroll.level_0.LazyTest"/>
+        </classes>
+    </test>
+
+    <test name="Flow 4 — Nested Lazy (Carousel in Category)">
+        <classes>
+            <class name="valid_non_scroll.NestedLazyTest"/>
+        </classes>
+    </test>
+
+    <test name="Valid — Level 1 Container">
+        <classes>
+            <class name="valid_non_scroll.level_1.ContainerTest"/>
+            <class name="valid_non_scroll.level_1.LazyTest"/>
+        </classes>
+    </test>
+
+    <test name="Invalid Non-Scroll — Level 0">
+        <classes>
+            <class name="invalid_non_scroll.level_0.ElementTest"/>
+            <class name="invalid_non_scroll.level_0.ContainerTest"/>
+            <class name="invalid_non_scroll.level_0.LazyTest"/>
+        </classes>
+    </test>
+
+    <test name="Invalid Non-Scroll — Level 1">
+        <classes>
+            <class name="invalid_non_scroll.level_1.container.ElementTest"/>
+            <class name="invalid_non_scroll.level_1.container.ContainerTest"/>
+            <class name="invalid_non_scroll.level_1.lazy.ElementTest"/>
+        </classes>
+    </test>
+
+    <test name="Invalid Non-Scroll — Level 2">
+        <classes>
+            <class name="invalid_non_scroll.level_2.container.ElementTest"/>
+            <class name="invalid_non_scroll.level_2.container.ContainerTest"/>
+            <class name="invalid_non_scroll.level_2.container.LazyTest"/>
+        </classes>
+    </test>
+
+    <test name="Invalid Non-Scroll — Level 3">
+        <classes>
+            <class name="invalid_non_scroll.level_3.container.ElementTest"/>
+            <class name="invalid_non_scroll.level_3.lazy.ElementTest"/>
+        </classes>
+    </test>
+
+    <test name="Invalid Scroll — Level 0">
+        <classes>
+            <class name="invalid_scroll.level_0.ElementTest"/>
+            <class name="invalid_scroll.level_0.ContainerTest"/>
+            <class name="invalid_scroll.level_0.LazyTest"/>
+        </classes>
+    </test>
+
+    <test name="Invalid Scroll — Level 1">
+        <classes>
+            <class name="invalid_scroll.level_1.container.ElementTest"/>
+            <class name="invalid_scroll.level_1.container.ContainerTest"/>
+            <class name="invalid_scroll.level_1.lazy.ElementTest"/>
+        </classes>
+    </test>
+
+    <test name="Invalid Scroll — Level 2">
+        <classes>
+            <class name="invalid_scroll.level_2.container.ElementTest"/>
+            <class name="invalid_scroll.level_2.container.ContainerTest"/>
+            <class name="invalid_scroll.level_2.container.LazyTest"/>
+        </classes>
+    </test>
+
+    <test name="Invalid Scroll — Level 3">
+        <classes>
+            <class name="invalid_scroll.level_3.container.ElementTest"/>
+            <class name="invalid_scroll.level_3.lazy.ElementTest"/>
+        </classes>
+    </test>
+
+</suite>

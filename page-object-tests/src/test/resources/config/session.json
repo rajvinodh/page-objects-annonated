@@ -1,0 +1,7 @@
+{
+  "android": {
+    "appium:newCommandTimeout": 60,
+    "appium:appPackage": "com.appium.playground",
+    "appium:appActivity": "com.appium.playground.MainActivity"
+  }
+}
